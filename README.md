@@ -46,3 +46,40 @@ payload = {
 response = requests.post(API_URL, headers=HEADERS, json=payload)
 print(response.json())
 ```
+
+---
+
+## 👤 About the Author
+
+**Juan M.**  
+Cloud Solutions Engineer | Azure App Services & Function Apps | AI Workflow Enthusiast  
+
+I design and troubleshoot distributed applications using **Azure App Services**, **Function Apps**, and **Langflow** for LLM-driven automation.  
+Currently exploring integrations between **Azure OpenAI** and **IBM Watson services** for hybrid AI workloads.
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/your-profile)
+- 🧠 [GitHub](https://github.com/your-github)
+- ✉️ Reach me at: your.email@example.com
+
+---
+
+## 🔗 IBM Watson & Langflow Quicklinks
+
+Here are useful references for anyone extending Langflow pipelines with IBM Watson components:
+
+### 🧰 IBM Watson Documentation
+- [IBM Watson Developer Cloud Docs](https://cloud.ibm.com/apidocs)
+- [Watson Assistant API Reference](https://cloud.ibm.com/apidocs/assistant)
+- [Watson Discovery API Reference](https://cloud.ibm.com/apidocs/discovery)
+- [Watson Speech to Text API](https://cloud.ibm.com/apidocs/speech-to-text)
+- [Watson Natural Language Understanding](https://cloud.ibm.com/apidocs/natural-language-understanding)
+
+### 🤖 IBM AI Services Tutorials
+- [IBM Watson Assistant Tutorials](https://developer.ibm.com/components/watson-assistant/)
+- [Integrating Watson with LangChain / Langflow](https://developer.ibm.com/tutorials/connect-ibm-watson-to-langchain/)
+- [IBM Cloud SDKs on GitHub](https://github.com/watson-developer-cloud)
+
+### 🧭 Langflow + Watson Integration Ideas
+- Use Watson NLU nodes to **analyze text sentiment or entities** before feeding it to an LLM.
+- Use Watson STT (Speech to Text) for **voice-enabled pipelines**.
+- Combine Langflow’s **custom component** feature with Watson SDKs to extend your flow beyond OpenAI endpoints.
