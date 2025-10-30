@@ -57,9 +57,9 @@ Cloud Solutions Engineer | Azure App Services & Function Apps | AI Workflow Enth
 I design and troubleshoot distributed applications using **Azure App Services**, **Function Apps**, and **Langflow** for LLM-driven automation.  
 Currently exploring integrations between **Azure OpenAI** and **IBM Watson services** for hybrid AI workloads.
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/your-profile)
-- 🧠 [GitHub](https://github.com/your-github)
-- ✉️ Reach me at: your.email@example.com
+- 💼 [LinkedIn](https://www.linkedin.com/in/jjvmr)
+- 🧠 [GitHub](https://github.com/jjvmr)
+- ✉️ Reach me at: jjvmamanirojas@gmail.com
 
 ---
 
