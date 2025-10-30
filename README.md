@@ -24,9 +24,9 @@ docker run -p 7860:7860 langflowai/langflow:latest
 To use this flow, download the JSON file and import it into your Langflow instance. You will need to configure your own LLM API key.
 
 Download flow: 
-[chatbot.json](flows/chatbot.json)
-[VectorStoreRAG.json](flows/VectorStoreRAG.json)
-[watsonAgent.json](flows/watsonAgent.json)
+[chatbot.json](flows/chatbot.json)  ||  
+[VectorStoreRAG.json](flows/VectorStoreRAG.json)  ||  
+[watsonAgent.json](flows/watsonAgent.json) 
 
 
 ### Python API example
